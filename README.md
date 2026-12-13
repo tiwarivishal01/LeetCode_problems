@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0338-counting-bits) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0198-house-robber) |
+| [0338-counting-bits](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0338-counting-bits) |
 | [0413-arithmetic-slices](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0413-arithmetic-slices) |
 | [0740-delete-and-earn](https://github.com/tiwarivishal01/LeetCode_problems/tree/master/0740-delete-and-earn) |
 ## Tree
